@@ -1,0 +1,10 @@
+farmer_id,state,crop,farm_size_ha,yield_kg,survey_year,problem_note
+F001,Rivers,Cassava,1.5,3000,2025,OK
+F002,Rivers,Cassava,,2800,2025,Missing farm size
+F003,Rivers,Maize,2.0,45000,2025,Yield too high to be true
+F004,Bayelsa,Cassava,1.0,2500,2019,Old data (2019)
+F005,Rivers,Yam,0.5,1200,2025,OK
+F001,Rivers,Cassava,1.5,3000,2025,Same farmer counted twice
+F006,Rivers,Maize,3 bags,900,2025,Wrong unit (bags instead of hectares)
+F007,Rivers,Rice,1.2,-400,2025,Negative yield
+F008,Bayelsa,Yam,0.8,1100,2025,OK
